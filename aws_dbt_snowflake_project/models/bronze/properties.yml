@@ -1,5 +1,0 @@
-models:
-  - name: bronze
-    description: Bronze layer models
-    config:
-      materialized: table

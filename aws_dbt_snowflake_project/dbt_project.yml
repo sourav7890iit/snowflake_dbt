@@ -35,4 +35,3 @@ models:
     bronze:
       +schema: bronze
       +materialized: table
-      +generate_schema_name: true
