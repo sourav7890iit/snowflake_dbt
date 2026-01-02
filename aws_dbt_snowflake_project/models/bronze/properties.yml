@@ -1,0 +1,13 @@
+models:
+  - name: bronze_bookings
+    description: Bronze layer models
+    config:
+      materialized: table
+  - name: bronze_hosts
+    description: Bronze layer models
+    config:
+      materialized: table
+  - name: bronze_listings
+    description: Bronze layer models
+    config:
+      materialized: table
