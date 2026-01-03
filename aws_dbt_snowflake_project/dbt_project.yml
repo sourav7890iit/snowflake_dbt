@@ -37,3 +37,8 @@ models:
     silver:
       +schema: silver
       +materialized: table
+    gold:
+      +schema: gold
+      +materialized: table
+      ephemeral:
+        +materialized: ephemeral
