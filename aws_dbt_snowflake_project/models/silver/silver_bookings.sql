@@ -7,7 +7,7 @@ SELECT
     booking_id,
     listing_id,
     booking_date,
-    (night_booked * booking_amount * 2) AS total_amount,
+    {{ multiply('nights_booked', 'booking_amount', 2) }} AS total_amount,
     cleaning_fee, 
     service_fee, 
     booking_status,
