@@ -2,7 +2,6 @@
 
 SELECT 
     listing_id,
-    listing_name,
     property_type,
     room_type,
     city,
