@@ -5,8 +5,10 @@ SELECT
     booking_id,
     listing_id,
     BOOKING_DATE,
-    {{ multiply('night_booked', 'booking_amount', 2) }} + cleaning_fee + service_fee 
+    {{ multiply('night_booked', 'booking_amount', 2) }} 
     as total_amount,
+    cleaning_fee , 
+    service_fee , 
     booking_status,
     created_at
     from {{ ref('bronze_bookings') }}
