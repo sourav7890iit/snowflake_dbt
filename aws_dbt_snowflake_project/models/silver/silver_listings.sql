@@ -10,6 +10,7 @@ SELECT
     accommodates,
     bedrooms,
     bathrooms,
-    {{ tag('price_per_night') }} AS price_per_night,
+    price_per_night,
+    {{ tag('price_per_night') }} AS tag_price_per_night,
     created_at
 FROM {{ ref('bronze_listings') }}
